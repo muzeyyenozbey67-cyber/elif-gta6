@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elif, GTA 6 oynayalım mı?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#1a0b36;--bg2:#2a1050;--pink:#ff4f9a;--orange:#ff9a3c;--cyan:#2de2e6;--text:#fff4ea;--mute:#c9b8e8;--card:#2b1456;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 "DM Sans",system-ui,sans-serif}
+h1,h2{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.02;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(180deg,var(--bg2) 0%,#6b1f6e 55%,#ff5f7a 80%,var(--orange) 100%);padding:56px 0 0;overflow:hidden}
+.mission{display:inline-block;background:rgba(0,0,0,.35);border:2px solid var(--cyan);color:var(--cyan);padding:6px 14px;border-radius:6px;font-weight:700;font-size:15px}
+.hero h1{font-size:clamp(46px,13vw,92px);margin:22px 0 16px;color:#fff;text-shadow:4px 4px 0 var(--pink)}
+.hero p{font-size:19px;max-width:30em;margin:0 0 28px}
+.btn{font:700 17px "DM Sans",system-ui,sans-serif;border:0;border-radius:999px;padding:14px 26px;cursor:pointer;color:#1a0b36;background:var(--cyan);text-decoration:none;display:inline-block}
+.btn:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.sun{height:120px;margin-top:36px;background:radial-gradient(ellipse at 50% 100%,#ffd36b 0,#ffd36b 38%,transparent 39%)}
+.city{display:flex;align-items:flex-end;gap:6px;height:90px;margin-top:-60px;justify-content:center}
+.city i{display:block;width:9%;background:var(--bg);border-top:3px solid var(--pink)}
+section{padding:56px 0 8px}
+h2{font-size:clamp(30px,8vw,46px);margin-bottom:12px;color:var(--orange)}
+.lead{color:var(--mute);margin:0 0 24px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.tile{background:var(--card);border-left:5px solid var(--pink);border-radius:10px;padding:18px}
+.tile:nth-child(2){border-color:var(--cyan)}.tile:nth-child(3){border-color:var(--orange)}
+.tile b{display:block;font-size:19px;margin-bottom:4px}
+.tile span{color:var(--mute);font-size:16px}
+details{background:var(--card);border-radius:10px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 18px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--cyan);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 18px 18px;color:var(--mute)}
+.deal{background:var(--card);border:2px dashed var(--orange);border-radius:12px;padding:22px}
+.deal label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;cursor:pointer}
+.deal input{width:22px;height:22px;accent-color:var(--pink);margin-top:3px;flex:none}
+.sign{margin:14px 0 0;color:var(--mute);font-size:15px}
+.final{text-align:center;padding:64px 0 72px}
+.final h2{color:#fff;text-shadow:3px 3px 0 var(--pink)}
+.choices{position:relative;min-height:150px;margin-top:28px;display:flex;gap:16px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+.yes{background:var(--pink);color:#fff;font-size:20px;padding:18px 34px}
+.no{background:#3d2a66;color:var(--mute)}
+.no.run{position:absolute;transition:left .18s,top .18s}
+#win{display:none;background:var(--card);border:3px solid var(--cyan);border-radius:14px;padding:26px;margin-top:10px;animation:pop .5s ease-out}
+#win h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;font-size:32px;color:var(--cyan);margin:0 0 8px}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:0 20px 36px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#win{animation:none}.no.run{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="mission">Yeni görev: Elif’le ortak oyun</span>
+    <h1>Elif, bir tur GTA 6 atalım.</h1>
+    <p>Bu sayfayı kardeşin Ömer yaptı. Tek bir amacı var: seni sadece bir oturuma ikna etmek. Beğenmezsen bir daha sormayacak. (Belki.)</p>
+    <a class="btn" href="#neden">Dinle, sonra karar ver</a>
+  </div>
+  <div class="sun"></div>
+  <div class="city" aria-hidden="true"><i style="height:50px"></i><i style="height:80px"></i><i style="height:40px"></i><i style="height:90px"></i><i style="height:60px"></i><i style="height:75px"></i><i style="height:45px"></i><i style="height:85px"></i></div>
+</header>
+
+<main class="wrap">
+  <section id="neden">
+    <h2>Sadece dövüş değil</h2>
+    <p class="lead">Bu oyunda yapabileceğin şeyler sandığından çok.</p>
+    <div class="grid">
+      <div class="tile"><b>Şehri gez</b><span>Arabaya at, radyoyu aç, hedefsizce sürmek bile eğlenceli.</span></div>
+      <div class="tile"><b>Hikâyeyi izle</b><span>Dizi gibi ilerleyen bir hikâye var. Birlikte yorum yaparız.</span></div>
+      <div class="tile"><b>Birlikte gül</b><span>Garip anlar çıkar. Kesin çıkar. Ve ikimiz de gülmeye bayılıyoruz.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>İtirazların hazır</h2>
+    <p class="lead">Tahmin ediyorum, şunlardan birini diyeceksin. Tıkla.</p>
+    <details><summary>“Oyun oynamayı sevmiyorum.”</summary><p>Anlıyorum. O yüzden kumandayı ben tutabilirim, sen yanımda oturup yön tarifi ver ya da sadece izle. İlk gün oynamak zorunda değilsin.</p></details>
+    <details><summary>“Vaktim yok.”</summary><p>30 dakika. Süreyi sen belirle, telefonda alarm kuralım. Alarm çalınca ben kapatırım, söz.</p></details>
+    <details><summary>“Ben hiç beceremem.”</summary><p>Ben de beceremem. Açıkçası en komik anlar da zaten hatalardan çıkıyor. Kimse kimseyi yargılamaz.</p></details>
+    <details><summary>“Başka bir gün olsun.”</summary><p>Tamam, gün seç. Cumartesi mi, Pazar mı? Atıştırmalıklar benden.</p></details>
+  </section>
+
+  <section>
+    <h2>Ömer’in sözleri</h2>
+    <p class="lead">Ciddiyim. Yazılı anlaşma bile yaptım.</p>
+    <div class="deal">
+      <label><input type="checkbox"><span>İlk bölümde ne yapacağımızı sen seçersin.</span></label>
+      <label><input type="checkbox"><span>Sinirlenmem, kaybetsem bile.</span></label>
+      <label><input type="checkbox"><span>İstediğin an “bitti” dersin, hemen bırakırız.</span></label>
+      <label><input type="checkbox"><span>Atıştırmalık ve içecek benden.</span></label>
+      <p class="sign">İmza: Ömer</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <h2>Karar zamanı, Elif.</h2>
+    <p class="lead">Bir tur. 30 dakika. İkimiz.</p>
+    <div class="choices" id="choices">
+      <button class="btn yes" id="yes" type="button">Tamam, oynayalım</button>
+      <button class="btn no" id="no" type="button">Hayır</button>
+    </div>
+    <div id="win" role="status">
+      <h3>Görev tamamlandı!</h3>
+      <p>Harika! Şimdi gün ve saat seçin, kumandayı hazırlayın. Ömer çok mutlu.</p>
+    </div>
+  </section>
+</main>
+<footer>Bu sayfa sadece abla ikna etmek için yapıldı. Ömer’den sevgilerle.</footer>
+
+<script>
+(function(){
+  var yes=document.getElementById('yes'),no=document.getElementById('no'),box=document.getElementById('choices'),win=document.getElementById('win');
+  var moves=0;
+  function run(e){
+    if(e&&e.type==='touchstart'){e.preventDefault();}
+    moves++;
+    no.classList.add('run');
+    var w=box.clientWidth-no.offsetWidth,h=box.clientHeight-no.offsetHeight;
+    no.style.left=Math.max(0,Math.random()*w)+'px';
+    no.style.top=Math.max(0,Math.random()*h)+'px';
+    if(moves>3){no.textContent='Yakalayamazsın';}
+    if(moves>7){no.textContent='Pes et :)';}
+  }
+  no.addEventListener('mouseenter',run);
+  no.addEventListener('touchstart',run,{passive:false});
+  no.addEventListener('focus',run);
+  no.addEventListener('click',run);
+  yes.addEventListener('click',function(){
+    box.style.display='none';
+    win.style.display='block';
+    win.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+})();
+</script>
+</body>
+</html>
